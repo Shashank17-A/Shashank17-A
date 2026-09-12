@@ -1,16 +1,25 @@
-## Hi there 👋
+Shashank Kadari
 
-<!--
-**Shashank17-A/Shashank17-A** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Security Architect | PKI Specialist — Fishers, Indiana, USA
 
-Here are some ideas to get you started:
+Encryption Services and PKI specialist with nearly 14 years of enterprise security experience — Public Key Infrastructure, cryptographic services, certificate lifecycle management, and digital trust — combined with strategic leadership and team-building across global operations.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+What I work on
+
+Enterprise certificate lifecycle management (CLM) automation — Venafi, AppViewX, ADCS, Sectigo, DigiCert, Entrust
+PKI architecture, CA design, and migrations across on-prem, Azure, and AWS
+HSM key lifecycle management (Thales), CyberArk CCP, and identity/access integration
+Automation scripting — PowerShell, Bash, Ansible — for certificate issuance, renewal, and revocation at scale
+Post-Quantum Cryptography (PQC) strategy and cryptographic algorithm evaluation
+
+Recent highlights
+
+Designed end-to-end certificate lifecycle automation reducing manual PKI operations by 80–90%
+Led enterprise CA migrations (Entrust → Sectigo) with zero downtime
+Built and scaled PKI operations teams across multiple organizations, mentoring engineers globally
+
+Repos worth a look
+
+(add once your first script repo is published)
+
+📄 Resume: https://Shashank17-A.github.io ✉️ shashank.kadari1@gmail.com 📞 +1 (469) 850-9671 💼 https://www.linkedin.com/in/shashank117
